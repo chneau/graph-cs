@@ -1,0 +1,9 @@
+{
+  "name": "graph-cs",
+  "private": true,
+  "scripts": {
+    "build": "dotnet build -c Release",
+    "test": "dotnet test -c Release",
+    "bench": "dotnet test -c Release --filter TestRunBenchmarkSuite --logger 'console;verbosity=detailed'"
+  }
+}
